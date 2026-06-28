@@ -1,0 +1,24 @@
+# Ortam değişkenleri ve hassas veriler
+.env
+.streamlit/secrets.toml
+
+# Python sanal ortamı
+venv/
+.venv/
+env/
+
+# Python derleme çıktıları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test ve geçici dosyalar
+scratch/
+
+# IDE ayarları
+.vscode/
+.idea/
+
+# pytest / cache
+.pytest_cache/
